@@ -21,7 +21,7 @@ API REST para gestión de usuarios desarrollada con FastAPI y PostgreSQL.
 ### 1. Clonar o descargar el proyecto
 
 ```bash
-cd GERSON_PEREIRA_AA5_EV04
+cd JUAN_CARABALI_AA5_EV05
 ```
 
 ### 2. Crear entorno virtual (recomendado)
